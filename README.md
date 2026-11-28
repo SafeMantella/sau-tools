@@ -62,6 +62,7 @@ Comportamento:
 - A **última linha do stdout é a URL do vídeo**. Se a publicação não for confirmada, sai com código de erro e salva `erro.png`.
 - Espera o rótulo de progresso perder o `%` antes de publicar (não depende do idioma do Studio).
 - Sessão expirada? Ele avisa `rode: sau-yt login`.
+- Long form também: confere a aba "Shorts" e depois a "Vídeos" (URL `watch?v=`), e espera o upload até 2 h. Thumbnail não é setada (fazer no Studio). **Gotcha (07/11/2026, long form 4,4 GB):** o upload terminou, mas um overlay do Studio (`tp-yt-iron-overlay-backdrop`) cobriu o `#done-button` e o script saiu com erro. O vídeo ficou salvo como rascunho privado com título e descrição; terminei no Studio (Detalhes → miniatura → Visibilidade → Salvar).
 - Sem flag de Short: vertical de até 3 min vira Short sozinho. Não agenda (o Studio tem "Programar"; não implementado).
 - Reel republicado como Short: suba privado, espere a checagem de direitos e só então publique. Short com mais de 60 s que recebe claim fica bloqueado.
 
